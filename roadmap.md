@@ -44,3 +44,8 @@
 - [x] Expand to 7–8 substantive pages with the same six Roman-numbered sections.
 - [x] Verify 10–12 references and retain synthetic-experiment caveats.
 - [x] Inspect every page and deliver the versioned PDF.
+
+# REVA SEE reports
+- [x] Inspect both templates and verify technical claims, references and current tests.
+- [ ] Prepare Major Project Phase-1 and Internship reports with figures and evidence boundaries.
+- [ ] Render and inspect every page; deliver editable Word and matching PDF files.
