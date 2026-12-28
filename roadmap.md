@@ -49,3 +49,6 @@
 - [x] Inspect both templates and verify technical claims, references and current tests.
 - [ ] Prepare Major Project Phase-1 and Internship reports with figures and evidence boundaries.
 - [ ] Render and inspect every page; deliver editable Word and matching PDF files.
+
+# Reported errors
+- [ ] Check the current preview and logs; fix any reproduced error or request the missing reproduction details.
